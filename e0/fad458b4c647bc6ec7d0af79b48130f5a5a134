@@ -1,0 +1,376 @@
+python/02-use-cases/customer_support/assistant/agent.py
+  6d5e53168f870243 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "e0fad458b4c647bc6ec7d0af79b48130f5a5a134",
+  "prompts": {
+    "073c516ec4bbc179": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-15ffe1a5-7b63-4163-805e-92c20676c5e2",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "0e59d107be534e62": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-cf772d96-af59-4e09-9609-4021d1430384",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 1
+    },
+    "200c8600cd6e0d8c": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-aa0b8cd2-b4df-4639-a93f-9c38519190b2",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "29d0364f92df210e": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-8d20f676-6ebd-42d7-98b4-e93e67e5553b",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "2c32fedacf324a54": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-1375c4cc-dc58-47f8-9b0e-23946fd231ba",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "2cd7c9ef795ffcbf": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-c74f9904-bf01-4d70-8c6c-6bc9da427828",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "2d43cbba011fdb86": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-29a30a7b-4233-4dea-b08a-2bedf9532c31",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "2f29ca36da42661f": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-7970de82-112b-43dc-8993-8e4a5f0bdf9c",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "2f7b1c91358dafa6": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-c6f89ff9-a93e-48d2-9b0d-08c1a2e8cfab",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 1,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    },
+    "39860b328c421712": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-73988032-24e5-4eb3-91e1-10d6fbf4774c",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "41fcc82e12530bb8": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-85fb8c95-46c3-41b6-8fe9-3edbfef16f19",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "54d33757fce164fe": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-40a0bdcc-8966-4e68-8309-f8f3c6e4ae89",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 0,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    },
+    "5a1f1d7ec36a7c57": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-ce0a09f8-9e7e-4de9-be91-1fa95fb7df24",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "5c07da3d6e90b9ce": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-e06f7da8-5f0a-40b7-9c55-8cc038156a0d",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 1
+    },
+    "5ee8316f85f63d74": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-10448fa6-cde7-4be8-b51f-60ad04d3d043",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "61d7f682a2defa96": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-ea09077e-c1e1-4273-be72-daee8fe20cbb",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "635eb4141875c335": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-44ee2a4a-7e4b-4cd1-83ed-78fd211956cc",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "6d5e53168f870243": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-ce79c9f7-ba13-4d42-8b61-c0044977e1f2",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "863ace3bd075c7c8": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-84569c35-9e61-461e-96b0-ab73e308ccb5",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "9fb4056d2c2cf9d1": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-af6cc84b-80a8-40b8-b76d-eb938b763d44",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "9fe5d532727ae647": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-63d122bd-de49-4a56-97a4-1e178389410b",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "a5f384b31c1796d5": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-7313dbf1-0c33-4294-a98a-ab70460729aa",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "c7a13ec5b7840dd3": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-82479923-cfc6-4ebd-a59e-8851613e61d5",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "e0190651642e9433": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-a91c2172-685f-4cb7-9316-e6901b7c22f8",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 1
+    },
+    "e0dfa63833c546f6": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-bae392b1-1042-4e61-b331-a5cc5f257d2c",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "edb3b43a67248254": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-98ee4fcd-93d8-4eac-b12c-9928611b4fbf",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "f21c3d5e50b9c713": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-3bee8a10-161f-4024-b9cc-4b39e9dd5e40",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "faac9dfdcdae4c5a": {
+      "agent_id": {
+        "tool": "trae-cue",
+        "id": "ai_tab-icr-2a9d120d-8830-4f76-8807-c97c75f22deb",
+        "model": "default"
+      },
+      "human_author": "Guox <gx_927@163.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
